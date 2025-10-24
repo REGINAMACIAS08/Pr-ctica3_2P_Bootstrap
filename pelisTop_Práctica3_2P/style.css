@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  color: #000;
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: #941b80;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 2px solid #000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 0;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 400;
+  color: black;
+}
+
+.logo span {
+  color: #082c78;
+  font-weight: 700;
+}
+
+.stars {
+  margin-left: 10px;
+  color: #ffee00;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+
+nav {
+  width: 100%;
+  background-color: #941b80;
+  border-top: 1px solid #000;
+}
+
+.nav-link {
+  color: black !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+  color: white !important;
+  transform: scale(1.05);
+  border-bottom: 2px solid #ffee00;
+}
+
+.nav-link.active {
+  color: white !important;
+  border-bottom: 2px solid #ffee00;
+}
+
+/* Secciones */
+section {
+  padding: 40px 20px;
+}
+
+section h2 {
+  color: #941b80;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.resena {
+  display: flex;
+  gap: 25px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 900px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resena:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.lado-izquierdo {
+  flex: 1;
+  max-width: 250px;
+  text-align: center;
+}
+
+.lado-izquierdo img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.estrellas {
+  color: #ffee00;
+  font-size: 20px;
+}
+
+.lado-derecho {
+  flex: 2;
+}
+
+.lado-derecho h3 {
+  margin-top: 0;
+  color: #941b80;
+}
+
+.lado-derecho p {
+  text-align: justify;
+  line-height: 1.5;
+  color: #333;
+}
+
+
+footer {
+  background-color: #941b80;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  border-top: 2px solid #000;
+}

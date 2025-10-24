@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PelisTOP</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <h1>Pelis<span>TOP</span></h1>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid justify-content-center">
+        <ul class="nav">
+          <li class="nav-item"><a href="#topmomento" class="nav-link active">TopMomento</a></li>
+          <li class="nav-item"><a href="#amor" class="nav-link">Amor</a></li>
+          <li class="nav-item"><a href="#accion" class="nav-link">Acción</a></li>
+          <li class="nav-item"><a href="#animacion" class="nav-link">Animación</a></li>
+          <li class="nav-item"><a href="#aventura" class="nav-link">Aventura</a></li>
+          <li class="nav-item"><a href="#comedia" class="nav-link">Comedia</a></li>
+          <li class="nav-item"><a href="#crimen" class="nav-link">Crimen</a></li>
+          <li class="nav-item"><a href="#familiares" class="nav-link">Familiares</a></li>
+          <li class="nav-item"><a href="#drama" class="nav-link">Drama</a></li>
+          <li class="nav-item"><a href="#guerra" class="nav-link">Guerra</a></li>
+          <li class="nav-item"><a href="#musicales" class="nav-link">Musicales</a></li>
+          <li class="nav-item"><a href="#terror" class="nav-link">Terror</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section id="topmomento">
+    <h2>Top Momento</h2>
+
+    <div class="resena">
+      <div class="lado-izquierdo">
+        <img src="lahoradela.png" alt="Weapons">
+        <div class="estrellas">★★★★☆</div>
+      </div>
+      <div class="lado-derecho">
+        <h3>Weapons</h3>
+        <p><strong>armando17user:</strong> Muy buena película, original, con excelente fotografía y gran dirección.</p>
+        <p><strong>sebas00p:</strong> La trama es interesante desde el comienzo aunque requiere paciencia.</p>
+        <p><strong>israelwi2:</strong> Hay escenas con algo de humor, pero sí mantiene suspenso.</p>
+      </div>
+    </div>
+
+    <div class="resena">
+      <div class="lado-izquierdo">
+        <img src="kpop.png" alt="Las Guerras Kpop">
+        <div class="estrellas">★★★★★</div>
+      </div>
+      <div class="lado-derecho">
+        <h3>Las Guerras Kpop</h3>
+        <p><strong>rom1naa4:</strong> Visualmente espectacular, llena de energía y color.</p>
+        <p><strong>amina356:</strong> El soundtrack es hermoso y la animación increíble.</p>
+      </div>
+    </div>
+
+    <div class="resena">
+      <div class="lado-izquierdo">
+        <img src="goodboy.png" alt="Good Boy">
+        <div class="estrellas">★★★☆☆</div>
+      </div>
+      <div class="lado-derecho">
+        <h3>Good Boy</h3>
+        <p><strong>carlitoos:</strong> Película intrigante con un mensaje sobre la empatía.</p>
+        <p><strong>7u7rodrigo:</strong> Puede sentirse lenta, pero mantiene su interés.</p>
+      </div>
+    </div>
+
+    <div class="resena" id="amor">
+      <div class="lado-izquierdo">
+        <img src="lalaland.png" alt="La La Land">
+        <div class="estrellas">★★★★★</div>
+      </div>
+      <div class="lado-derecho">
+        <h3>La La Land</h3>
+        <p><strong>fatimacordov4:</strong> Una obra maestra llena de color y pasión.</p>
+        <p><strong>wendy882:</strong> Hermosamente triste, con una dirección impecable.</p>
+        <p><strong>karlamia:</strong> Perfecta si te gustan los musicales románticos.</p>
+      </div>
+    </div>
+
+    <div class="resena">
+      <div class="lado-izquierdo">
+        <img src="amartduele.png" alt="Amar te duele">
+        <div class="estrellas">★★★★☆</div>
+      </div>
+      <div class="lado-derecho">
+        <h3>Amar te duele</h3>
+        <p><strong>chansawmex:</strong> Un clásico mexicano sobre el amor imposible entre clases sociales.</p>
+        <p><strong>pedrohigareda:</strong> Te hace llorar y recordar tu juventud.</p>
+        <p><strong>georgemoon:</strong> Muestra la dura realidad de la discriminación social.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 PelisTOP | Todos los derechos reservados</p>
+  </footer>
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+ 
+  <script>
+    const navLinks = document.querySelectorAll('.nav-link');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
